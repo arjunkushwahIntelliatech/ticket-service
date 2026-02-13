@@ -1,0 +1,13 @@
+Ticket Entity (Recommended – minimal)
+Field	Why
+id	Primary key
+userId	Link to User service (FK by ID only)
+movieName	What movie
+showTime	When
+seatNumber	Which seat
+theatreName	Where
+price	Ticket price
+status	BOOKED / CANCELLED
+createdAt	Audit
+
+That’s enough.
